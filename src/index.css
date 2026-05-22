@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #ffffff;
+  --bg-secondary: #f7f7f5;
+  --text: #1a1a18;
+  --text-secondary: #6b6a65;
+  --text-tertiary: #b0afa8;
+  --border: rgba(0,0,0,0.10);
+  --border-hover: rgba(0,0,0,0.22);
+  --accent: #7F77DD;
+  --accent-dark: #3C3489;
+  --accent-glow: rgba(127,119,221,0.15);
+  --done-color: #1D9E75;
+  --done-light: #E1F5EE;
+  --done-dark: #085041;
+  --done-border: #9FE1CB;
+  --danger: #E24B4A;
+  --danger-light: #FCEBEB;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1a;
+    --bg-secondary: #242422;
+    --text: #f0efe8;
+    --text-secondary: #a09f98;
+    --text-tertiary: #5a5955;
+    --border: rgba(255,255,255,0.10);
+    --border-hover: rgba(255,255,255,0.22);
+    --done-light: #04342C;
+    --done-dark: #9FE1CB;
+    --done-border: #0F6E56;
+    --danger-light: #501313;
+  }
+}
+
+html { font-size: 16px; }
+
+body {
+  font-family: 'Syne', sans-serif;
+  background: var(--bg-secondary);
+  color: var(--text);
+  min-height: 100vh;
+  padding: 3rem 1rem 5rem;
+}
+
+@media (max-width: 480px) {
+  body { padding: 2rem 0.75rem 4rem; }
+}

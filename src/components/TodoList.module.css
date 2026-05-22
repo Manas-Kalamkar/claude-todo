@@ -1,0 +1,22 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-tertiary);
+}
+
+.emptyIcon {
+  font-size: 42px;
+  opacity: 0.35;
+  margin-bottom: 10px;
+}
+
+.emptyText {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+}
